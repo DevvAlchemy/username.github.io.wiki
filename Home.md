@@ -19,8 +19,8 @@ I am Carlito, a passionate web developer specializing in HTML, CSS, JavaScript, 
 ## Skills
 > HTML: Proficient in structuring web content and implementing semantic HTML for better accessibility.
 > CSS: Experienced in styling websites with modern CSS techniques, including Flexbox and Grid, and creating responsive designs.
-> JavaScript: Skilled in writing dynamic, interactive web applications, with a strong understanding of DOM manipulation and event handling.
-> UX Design: Focused on user-centered design principles, usability testing, and creating intuitive interfaces that improve user satisfaction.
+JavaScript: Skilled in writing dynamic, interactive web applications, with a strong understanding of DOM manipulation and event handling.
+UX Design: Focused on user-centered design principles, usability testing, and creating intuitive interfaces that improve user satisfaction.
 
 ## Projects
 1. [EveryBot](https://github.com/DevvAlchemy/EveryBot)
