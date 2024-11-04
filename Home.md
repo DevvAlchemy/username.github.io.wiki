@@ -13,14 +13,16 @@ Welcome to my Portfolio Wiki! This space showcases my projects, skills, and cont
 * [Contributing](https://github.com/DevvAlchemy/username.github.io/wiki/_new#contributing)
 * [Contact](https://github.com/DevvAlchemy/username.github.io/wiki/_new#contact)
 
+***
+
 ## Introduction
 I am Carlito, a passionate web developer specializing in HTML, CSS, JavaScript, and UX Design. My goal is to create visually appealing and user-friendly web applications that enhance the user experience.
 
 ## Skills
-> HTML: Proficient in structuring web content and implementing semantic HTML for better accessibility.
-> CSS: Experienced in styling websites with modern CSS techniques, including Flexbox and Grid, and creating responsive designs.
-JavaScript: Skilled in writing dynamic, interactive web applications, with a strong understanding of DOM manipulation and event handling.
-UX Design: Focused on user-centered design principles, usability testing, and creating intuitive interfaces that improve user satisfaction.
+* HTML: Proficient in structuring web content and implementing semantic HTML for better accessibility.
+* CSS: Experienced in styling websites with modern CSS techniques, including Flexbox and Grid, and creating responsive designs.
+* JavaScript: Skilled in writing dynamic, interactive web applications, with a strong understanding of DOM manipulation and event handling.
+* UX Design: Focused on user-centered design principles, usability testing, and creating intuitive interfaces that improve user satisfaction.
 
 ## Projects
 1. [EveryBot](https://github.com/DevvAlchemy/EveryBot)
