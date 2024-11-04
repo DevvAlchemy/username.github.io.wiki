@@ -1,4 +1,5 @@
-# Hi There, 
+# Greetings,
+ 
 Welcome to my Portfolio Wiki! This space showcases my projects, skills, and contributions in web development and UX design. Explore to learn more about my work and how you can get involved.
 
 ### Table of Contents
@@ -35,8 +36,50 @@ A skateboard company focused on innovative designs and high-quality products.
 A fictitious aircraft company that manufactures helicopters, drones, and jets.
 
 
+Getting Started
+To get started with my projects, clone the repository of your interest:
+
+bash
+Copy code
+git clone https://github.com/RoyalK/Project-Name.git
+cd Project-Name
+Ensure you have the necessary tools and frameworks installed (e.g., Node.js, npm).
+
+Design Principles
+User-Centered Design: Prioritizing user needs and feedback throughout the design process.
+Consistency: Ensuring uniformity in design elements to create a cohesive experience.
+Accessibility: Making sure that all users, including those with disabilities, can navigate and interact with my projects.
+Responsive Design: Crafting designs that look and function well on various devices and screen sizes.
+Installation Instructions
+Follow these steps to set up the project locally:
+
+Clone the repository.
+Install dependencies (if applicable):
+bash
+Copy code
+npm install
+Run the application:
+bash
+Copy code
+npm start
+Usage
+Each project will have its own specific usage instructions, which can be found in the project's README file. Here’s a general example of how to use one of my web applications:
+
+Open your browser and navigate to http://localhost:3000.
+Explore the features and functionalities provided.
+Contributing
+I welcome contributions! If you'd like to contribute to my projects, please follow these guidelines:
+
+Fork the repository.
+Create a new branch (git checkout -b feature/YourFeature).
+Commit your changes (git commit -m 'Add new feature').
+Push to the branch (git push origin feature/YourFeature).
+Open a pull request.
+
+
+
 Contact
 Feel free to reach out to me for collaborations, feedback, or inquiries:
 
 Email: Carlito.kabambi@triosstudent.com
-GitHub: [Carlito GitHub](https://github.com/RDevvAlchemy)
+GitHub: [DevvAlchemy](https://github.com/DevvAlchemy)
