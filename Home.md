@@ -2,15 +2,15 @@
 Welcome to my Portfolio Wiki! This space showcases my projects, skills, and contributions in web development and UX design. Explore to learn more about my work and how you can get involved.
 
 ### Table of Contents
-[Introduction](https://github.com/DevvAlchemy/username.github.io/wiki/_new#introduction)
-[Skills](https://github.com/DevvAlchemy/username.github.io/wiki/_new#skills)
-[Projects](https://github.com/DevvAlchemy/username.github.io/wiki/_new#projects)
-[Getting Started](https://github.com/DevvAlchemy/username.github.io/wiki/_new#getting-started)
-[Design Principles](https://github.com/DevvAlchemy/username.github.io/wiki/_new#design-principles)
-[Installation Instructions](https://github.com/DevvAlchemy/username.github.io/wiki/_new#installation-instructions)
-[Usage](https://github.com/DevvAlchemy/username.github.io/wiki/_new#usage)
-[Contributing](https://github.com/DevvAlchemy/username.github.io/wiki/_new#contributing)
-[Contact](https://github.com/DevvAlchemy/username.github.io/wiki/_new#contact)
+* [Introduction](https://github.com/DevvAlchemy/username.github.io/wiki/_new#introduction)
+* [Skills](https://github.com/DevvAlchemy/username.github.io/wiki/_new#skills)
+* [Projects](https://github.com/DevvAlchemy/username.github.io/wiki/_new#projects)
+* [Getting Started](https://github.com/DevvAlchemy/username.github.io/wiki/_new#getting-started)
+* [Design Principles](https://github.com/DevvAlchemy/username.github.io/wiki/_new#design-principles)
+* [Installation Instructions](https://github.com/DevvAlchemy/username.github.io/wiki/_new#installation-instructions)
+* [Usage](https://github.com/DevvAlchemy/username.github.io/wiki/_new#usage)
+* [Contributing](https://github.com/DevvAlchemy/username.github.io/wiki/_new#contributing)
+* [Contact](https://github.com/DevvAlchemy/username.github.io/wiki/_new#contact)
 
 ## Introduction
 I am Carlito, a passionate web developer specializing in HTML, CSS, JavaScript, and UX Design. My goal is to create visually appealing and user-friendly web applications that enhance the user experience.
