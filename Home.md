@@ -20,7 +20,8 @@ HTML: Proficient in structuring web content and implementing semantic HTML for b
 CSS: Experienced in styling websites with modern CSS techniques, including Flexbox and Grid, and creating responsive designs.
 JavaScript: Skilled in writing dynamic, interactive web applications, with a strong understanding of DOM manipulation and event handling.
 UX Design: Focused on user-centered design principles, usability testing, and creating intuitive interfaces that improve user satisfaction.
-Projects
+
+## Projects
 1. [EveryBot](https://github.com/DevvAlchemy/EveryBot)
 A website dedicated to showcasing small robots designed to assist with daily activities.
 
